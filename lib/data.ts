@@ -116,7 +116,7 @@ export const memories = [
 
   {
     type: "video",
-    src: "/memories/video-1.mp4",
+    src: "/memories/Video-1.mp4",
     caption: "Our favorite moment",
   },
 
@@ -134,7 +134,7 @@ export const memories = [
 
   {
     type: "video",
-    src: "/memories/video-2.mp4",
+    src: "/memories/Video-2.mp4",
     caption: "A little memory",
   },
 
